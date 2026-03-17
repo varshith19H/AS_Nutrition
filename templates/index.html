@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AS Nutrition Centre | Personalized Weight Loss & Wellness Programs</title>
+    <meta name="description"
+        content="AS Nutrition Centre helps adults achieve sustainable weight loss and balanced wellness through personalized diet plans and Nutritional consultations in Jammikunta, Karimnagar.">
+    <meta name="keywords"
+        content="nutritionist Jammikunta, weight loss program Karimnagar, Nutritional nutrition counselling, Herbalife products Jammikunta">
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+
+<body>
+    <!-- Loading Animation -->
+    <div id="loader" class="loader-overlay">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Header / Nav placeholder -->
+    <header class="header">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-text">AS Nutrition<span class="logo-accent">.</span></span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#programs">Programs</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="#contact" class="btn btn-primary">Book a Consultation</a>
+                </div>
+                <button class="menu-toggle" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-text-top">
+                        <div class="trust-badge">
+                            <i data-lucide="map-pin" class="icon-small"></i>
+                            <span>Nutritional consultations in Jammikunta</span>
+                        </div>
+                        <h1 class="hero-title">
+                            Healthy Weight Loss & Nutrition diet by <span class="highlight">Expert Wellness Coach</span>
+                        </h1>
+                        <p class="hero-subtitle">
+                            AS Nutrition Centre helps adults achieve balanced health through personalized diet plans,
+                            regular Nutrition centre follow-ups, and trusted Herbalife nutritional products.
+                        </p>
+                        <ul class="proof-points">
+                            <li>
+                                <i data-lucide="check-circle-2" class="icon-primary"></i>
+                                <span><strong>Personalized Care:</strong> Custom plans based on your metabolism &
+                                    lifestyle.</span>
+                            </li>
+                            <li>
+                                <i data-lucide="check-circle-2" class="icon-primary"></i>
+                                <span><strong>Ongoing Support:</strong> Regular Nutritional follow-ups & community
+                                    workshops.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="hero-actions">
+                        <div class="hero-ctas">
+                            <a href="#contact" class="btn btn-primary">Book a Consultation</a>
+                            <a href="#products" class="btn btn-secondary">Shop Herbalife Products</a>
+                        </div>
+                        <p class="hero-assurance">
+                            <i data-lucide="shield-check" class="icon-tiny"></i>
+                            Personalized plan review within 48 hours
+                        </p>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <!-- Image placeholder with glassmorphism card -->
+                    <div class="hero-image-placeholder">
+                        <div class="glass-panel stats-card">
+                            <div class="stats-icon-wrapper">
+                                <i data-lucide="award" class="icon-accent"></i>
+                            </div>
+                            <div class="stats-text">
+                                <span class="stats-number">Qualified</span>
+                                <span class="stats-label">Nutritionists</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section services-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Personalized Programs for <span class="highlight">Lasting Wellness</span>
+                    </h2>
+                    <p class="section-subtitle">Our Nutritional-centre approach combines tailored diet plans, active
+                        counseling, and trusted Herbalife nutrition support.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Card 1 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i data-lucide="scale"></i></div>
+                        <h3 class="service-title">Weight-Loss Programs</h3>
+                        <p class="service-desc">Tailored plans based on metabolism, lifestyle, and goals. Includes
+                            strict meal plans & progress tracking.</p>
+                        <a href="#contact" class="service-link">Request Plan <i data-lucide="arrow-right"></i></a>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="service-card staggered card-primary">
+                        <div class="service-icon"><i data-lucide="stethoscope"></i></div>
+                        <h3 class="service-title">Nutrition Consultation</h3>
+                        <p class="service-desc">One-on-one in-Nutritional consultations with qualified nutritionists.
+                            Continued follow-up support.</p>
+                        <a href="#contact" class="service-link">Book Consultation <i data-lucide="arrow-right"></i></a>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="service-card">
+                        <div class="service-icon"><i data-lucide="heart-pulse"></i></div>
+                        <h3 class="service-title">Wellness Coaching</h3>
+                        <p class="service-desc">Habit design, sustainable eating, community workshops, and seminars for
+                            long-term health benefits.</p>
+                        <a href="#contact" class="service-link">Join Workshops <i data-lucide="arrow-right"></i></a>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="service-card staggered card-primary">
+                        <div class="service-icon"><i data-lucide="shopping-bag"></i></div>
+                        <h3 class="service-title">Product Support & Retail</h3>
+                        <p class="service-desc">Herbalife meal replacements, protein, vitamins, and digestive
+                            support—recommended as part of plans.</p>
+                        <a href="#products" class="service-link">Shop Products <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Programs & Highlights Section -->
+        <section id="programs" class="section programs-section">
+            <div class="container container-narrow">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Your Journey to <span class="highlight">Better Health</span></h2>
+                    <p class="section-subtitle">What to expect when you join our personalized Nutritional programs.</p>
+                </div>
+
+                <div class="steps-container">
+                    <!-- Step 1 -->
+                    <div class="step-card">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h3>Initial Consultation</h3>
+                            <p>We assess your metabolism, lifestyle, and dietary preferences in our Nutrition centre to
+                                define
+                                your baseline.</p>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="step-card">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h3>Customized Plan</h3>
+                            <p>Receive a tailored diet and nutrition plan that fits your everyday life, ensuring
+                                sustainable weight-gain.</p>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="step-card">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h3>Ongoing Support</h3>
+                            <p>Benefit from regular check-ins, progress tracking, and access to our wellness community
+                                workshops.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="section products-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Trusted <span class="highlight">Herbalife</span> Support</h2>
+                    <p class="section-subtitle">Premium nutritional products to supplement your daily intake and support
+                        your customized plan.</p>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Product Category 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <div class="img-placeholder bg-green">
+                                <i data-lucide="glass-water" class="product-icon"></i>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Meal Replacements</h3>
+                            <p class="product-desc">Nutrient-dense shakes providing balanced macros for busy lifestyles.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Product Category 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <div class="img-placeholder bg-accent">
+                                <i data-lucide="biceps-flexed" class="product-icon"></i>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Protein Boosters</h3>
+                            <p class="product-desc">High-quality formulas designed to support healthy weight loss and
+                                recovery.</p>
+                        </div>
+                    </div>
+
+                    <!-- Product Category 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <div class="img-placeholder bg-blue">
+                                <i data-lucide="pill" class="product-icon"></i>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Vitamins & Digestion</h3>
+                            <p class="product-desc">Essential multivitamins and digestive aids for optimal nutrient
+                                absorption.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center" style="margin-top: var(--spacing-6);">
+                    <a href="#contact" class="btn btn-secondary">Inquire About Products</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Feedback Section -->
+        <section id="feedback" class="section feedback-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Happy <span class="highlight">Customers</span></h2>
+                    <p class="section-subtitle">Real results and stories from people who transformed their lives with our customized plans.</p>
+                </div>
+
+                <div class="feedback-grid">
+                    <!-- Feedback 1 -->
+                    <div class="feedback-card glass-panel">
+                        <div class="feedback-image">
+                            <!-- Place your photo in static/images folder: e.g. Customer1.jpg -->
+                            <img src="{{ url_for('static', filename='images/Customer1.jpg') }}" alt="Happy Customer 1" loading="lazy">
+                        </div>
+                        <div class="feedback-content">
+                            <div class="rating">
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                            </div>
+                            <p class="feedback-text">"The personalized nutrition plan changed my life. I've lost weight sustainably and feel more energetic than ever before."</p>
+                            <h4 class="customer-name">- Customer 1</h4>
+                        </div>
+                    </div>
+
+                    <!-- Feedback 2 -->
+                    <div class="feedback-card glass-panel">
+                        <div class="feedback-image">
+                            <!-- Place your photo in static/images folder: e.g. Customer2.jpg -->
+                            <img src="{{ url_for('static', filename='images/Customer2.jpg') }}" alt="Happy Customer 2" loading="lazy">
+                        </div>
+                        <div class="feedback-content">
+                            <div class="rating">
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                            </div>
+                            <p class="feedback-text">"Amazing support and regular follow-ups made it easy to stick to my diet. The Herbalife products are great!"</p>
+                            <h4 class="customer-name">- Customer 2</h4>
+                        </div>
+                    </div>
+
+                    <!-- Feedback 3 -->
+                    <div class="feedback-card glass-panel">
+                        <div class="feedback-image">
+                            <!-- Place your photo in static/images folder: e.g. Customer3.jpg -->
+                            <img src="{{ url_for('static', filename='images/Customer3.jpg') }}" alt="Happy Customer 3" loading="lazy">
+                        </div>
+                        <div class="feedback-content">
+                            <div class="rating">
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                            </div>
+                            <p class="feedback-text">"I finally managed to gain weight and build muscle thanks to their expert advice and personalized approach."</p>
+                            <h4 class="customer-name">- Customer 3</h4>
+                        </div>
+                    </div>
+
+                    <!-- Feedback 4 -->
+                    <div class="feedback-card glass-panel">
+                        <div class="feedback-image">
+                            <!-- Place your photo in static/images folder: e.g. Customer4.jpg -->
+                            <img src="{{ url_for('static', filename='images/Customer4.jpg') }}" alt="Happy Customer 4" loading="lazy">
+                        </div>
+                        <div class="feedback-content">
+                            <div class="rating">
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                                <i data-lucide="star" class="icon-accent fill-accent"></i>
+                            </div>
+                            <p class="feedback-text">"Highly recommend AS Nutrition Centre. Professional, caring, and they really know what they are doing."</p>
+                            <h4 class="customer-name">- Customer 4</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Staff Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-content">
+                        <h2 class="section-title">Expert Care in <span class="highlight">Jammikunta</span></h2>
+                        <p class="section-subtitle">Our Nutrition centre is built on the foundation of Nutritional
+                            expertise and
+                            empathetic care.</p>
+
+                        <div class="staff-list">
+                            <!-- Provider 1 -->
+                            <div class="staff-card">
+                                <div class="staff-avatar">
+                                    <i data-lucide="user"></i>
+                                </div>
+                                <div class="staff-info">
+                                    <h4>D. Sadanandam</h4>
+                                    <p class="staff-role">Lead Nutritionist and wellness coach</p>
+                                    <p class="staff-cred">10+ years experience in metabolic health & sustained weight
+                                        management.</p>
+                                </div>
+                            </div>
+
+                            <!-- Single Provider -->
+                        </div>
+                    </div>
+
+                    <div class="about-trust">
+                        <div class="glass-panel Nutritional-info-card">
+                            <h3 style="margin-bottom: var(--spacing-4);">Nutritional centre Location</h3>
+                            <ul class="contact-list">
+                                <li>
+                                    <i data-lucide="map-pin"></i>
+                                    <span>AS Nutrition Centre, Huzurabad road, in front of IOC petrol pump, Jammikunta,
+                                        Karimnagar, 505122</span>
+                                </li>
+                                <li>
+                                    <i data-lucide="clock"></i>
+                                    <span>Mon - Sat: 7:00 AM - 9:00 AM</span>
+                                </li>
+                                <li>
+                                    <i data-lucide="phone"></i>
+                                    <span>+91 98765 43210</span>
+                                </li>
+                            </ul>
+                            <div class="trust-marks">
+                                <div class="trust-mark-item">
+                                    <i data-lucide="shield-check" class="icon-primary"></i>
+                                    <span>Certified Professional</span>
+                                </div>
+                                <div class="trust-mark-item">
+                                    <i data-lucide="leaf" class="icon-primary"></i>
+                                    <span>Herbalife Independent Distributor</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Lead Form Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container container-narrow">
+                <div class="contact-wrapper glass-panel">
+                    <div class="section-header text-center" style="margin-bottom: var(--spacing-6);">
+                        <h2 class="section-title">Request a <span class="highlight">Personalized Plan</span></h2>
+                        <p class="section-subtitle">Take the first step towards sustainable wellness. We review all
+                            requests within 48 hours.</p>
+                    </div>
+
+                    <form id="lead-form" class="lead-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" required placeholder="+91">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="goal">Primary Goal</label>
+                            <select id="goal" required>
+                                <option value="">Select your goal...</option>
+                                <option value="weight-gain">Weight Gain Program</option>
+                                <option value="consultation">General Consultation</option>
+                                <option value="products">Product Inquiry</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="product-interest">
+                            <label for="product-interest">I am optionally interested in Herbalife nutrition
+                                products.</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Submit Request</button>
+                    </form>
+
+                    <!-- Success Message (Hidden by default) -->
+                    <div id="form-success" class="form-success" style="display: none;">
+                        <i data-lucide="check-circle" class="success-icon"></i>
+                        <h3>Request Received!</h3>
+                        <p>Thank you. A nutritionist will review your request and contact you within 48 hours to
+                            schedule your consultation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer placeholder -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 AS Nutrition Centre, Jammikunta</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
